@@ -1,0 +1,60 @@
+<UserControl x:Class="LibraryManageSystem.View.DashboardView"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:local="clr-namespace:LibraryManageSystem.View"
+      xmlns:ui="http://schemas.lepo.co/wpfui/2022/xaml"
+      xmlns:prism="http://prismlibrary.com/"
+      prism:ViewModelLocator.AutoWireViewModel="True"
+      mc:Ignorable="d" 
+      d:DesignHeight="450" d:DesignWidth="800">
+
+    <Grid Margin="20">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <TextBlock Text="{DynamicResource Lang_Dashboard}" FontSize="28" FontWeight="Bold" Margin="0,0,0,20"/>
+
+        <UniformGrid Grid.Row="1" Columns="3" Rows="2">
+            <ui:Card Margin="10" Padding="20" Background="#2D2D30">
+                <StackPanel>
+                    <TextBlock Text="{DynamicResource Lang_TotalBooks}" FontSize="18" Foreground="Gray"/>
+                    <TextBlock Text="{Binding TotalBooks}" FontSize="48" FontWeight="Bold" Margin="0,10,0,0"/>
+                </StackPanel>
+            </ui:Card>
+            <ui:Card Margin="10" Padding="20" Background="#2D2D30">
+                <StackPanel>
+                    <TextBlock Text="{DynamicResource Lang_TotalMembers}" FontSize="18" Foreground="Gray"/>
+                    <TextBlock Text="{Binding TotalMembers}" FontSize="48" FontWeight="Bold" Margin="0,10,0,0"/>
+                </StackPanel>
+            </ui:Card>
+            <ui:Card Margin="10" Padding="20" Background="#2D2D30">
+                <StackPanel>
+                    <TextBlock Text="{DynamicResource Lang_BooksBorrowed}" FontSize="18" Foreground="Gray"/>
+                    <TextBlock Text="{Binding BooksBorrowed}" FontSize="48" FontWeight="Bold" Margin="0,10,0,0"/>
+                </StackPanel>
+            </ui:Card>
+            <ui:Card Margin="10" Padding="20" Background="#2D2D30">
+                <StackPanel>
+                    <TextBlock Text="{DynamicResource Lang_BooksAvailable}" FontSize="18" Foreground="Gray"/>
+                    <TextBlock Text="{Binding BooksAvailable}" FontSize="48" FontWeight="Bold" Margin="0,10,0,0"/>
+                </StackPanel>
+            </ui:Card>
+            <ui:Card Margin="10" Padding="20" Background="#2D2D30">
+                <StackPanel>
+                    <TextBlock Text="{DynamicResource Lang_OverdueBooks}" FontSize="18" Foreground="Gray"/>
+                    <TextBlock Text="{Binding OverdueBooks}" FontSize="48" FontWeight="Bold" Foreground="#FF6B6B" Margin="0,10,0,0"/>
+                </StackPanel>
+            </ui:Card>
+            <ui:Card Margin="10" Padding="20" Background="#2D2D30">
+                <StackPanel>
+                    <TextBlock Text="{DynamicResource Lang_TotalFines}" FontSize="18" Foreground="Gray"/>
+                    <TextBlock Text="{Binding TotalFines, StringFormat=C}" FontSize="48" FontWeight="Bold" Foreground="#4CAF50" Margin="0,10,0,0"/>
+                </StackPanel>
+            </ui:Card>
+        </UniformGrid>
+    </Grid>
+</UserControl>

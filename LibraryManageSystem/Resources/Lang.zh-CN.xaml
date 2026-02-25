@@ -1,0 +1,91 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                    xmlns:system="clr-namespace:System;assembly=mscorlib">
+    <system:String x:Key="Lang_Dashboard">仪表盘</system:String>
+    <system:String x:Key="Lang_BookManagement">图书管理</system:String>
+    <system:String x:Key="Lang_MemberManagement">会员管理</system:String>
+    <system:String x:Key="Lang_BorrowBooks">借阅图书</system:String>
+    <system:String x:Key="Lang_ReturnBooks">归还图书</system:String>
+    <system:String x:Key="Lang_LibrarySystem">图书管理系统</system:String>
+    <system:String x:Key="Lang_SwitchLanguage">切换语言</system:String>
+
+    <system:String x:Key="Lang_SearchBooks">搜索图书...</system:String>
+    <system:String x:Key="Lang_Search">搜索</system:String>
+    <system:String x:Key="Lang_Clear">清除</system:String>
+    <system:String x:Key="Lang_AddBook">添加图书</system:String>
+    <system:String x:Key="Lang_Import">导入</system:String>
+    <system:String x:Key="Lang_Export">导出</system:String>
+    <system:String x:Key="Lang_GenerateRandom">生成随机</system:String>
+    <system:String x:Key="Lang_ID">编号</system:String>
+    <system:String x:Key="Lang_Title">标题</system:String>
+    <system:String x:Key="Lang_Author">作者</system:String>
+    <system:String x:Key="Lang_Category">分类</system:String>
+    <system:String x:Key="Lang_ISBN">ISBN</system:String>
+    <system:String x:Key="Lang_Status">状态</system:String>
+    <system:String x:Key="Lang_TotalCopies">总副本数</system:String>
+    <system:String x:Key="Lang_AvailableCopies">可用副本数</system:String>
+    <system:String x:Key="Lang_Actions">操作</system:String>
+    <system:String x:Key="Lang_Edit">编辑</system:String>
+    <system:String x:Key="Lang_Delete">删除</system:String>
+    <system:String x:Key="Lang_EditBook">编辑图书</system:String>
+
+    <system:String x:Key="Lang_SearchMembers">搜索会员...</system:String>
+    <system:String x:Key="Lang_AddMember">添加会员</system:String>
+    <system:String x:Key="Lang_EditMember">编辑会员</system:String>
+    <system:String x:Key="Lang_Name">姓名</system:String>
+    <system:String x:Key="Lang_Phone">电话</system:String>
+    <system:String x:Key="Lang_Email">邮箱</system:String>
+    <system:String x:Key="Lang_MemberType">会员类型</system:String>
+    <system:String x:Key="Lang_JoinDate">加入日期</system:String>
+
+    <system:String x:Key="Lang_SelectMember">选择会员</system:String>
+    <system:String x:Key="Lang_SelectBook">选择图书</system:String>
+    <system:String x:Key="Lang_Borrow">借阅</system:String>
+    <system:String x:Key="Lang_BorrowRecords">借阅记录</system:String>
+    <system:String x:Key="Lang_MemberName">会员姓名</system:String>
+    <system:String x:Key="Lang_BookTitle">图书标题</system:String>
+    <system:String x:Key="Lang_BorrowDate">借阅日期</system:String>
+    <system:String x:Key="Lang_DueDate">应还日期</system:String>
+    <system:String x:Key="Lang_FineAmount">罚款金额</system:String>
+
+    <system:String x:Key="Lang_SearchRecords">搜索记录...</system:String>
+    <system:String x:Key="Lang_Return">归还</system:String>
+    <system:String x:Key="Lang_Lost">丢失</system:String>
+    <system:String x:Key="Lang_PendingReturns">待还记录</system:String>
+
+    <system:String x:Key="Lang_TotalBooks">图书总数</system:String>
+    <system:String x:Key="Lang_TotalMembers">会员总数</system:String>
+    <system:String x:Key="Lang_BooksBorrowed">已借出图书</system:String>
+    <system:String x:Key="Lang_BooksAvailable">可借阅图书</system:String>
+    <system:String x:Key="Lang_OverdueBooks">逾期图书</system:String>
+    <system:String x:Key="Lang_TotalFines">总罚款</system:String>
+
+    <system:String x:Key="Lang_MemberColon">会员:</system:String>
+    <system:String x:Key="Lang_BookColon">图书:</system:String>
+    <system:String x:Key="Lang_RecentBorrowRecords">最近借阅记录</system:String>
+    <system:String x:Key="Lang_RecordID">记录编号</system:String>
+    <system:String x:Key="Lang_Overdue">逾期</system:String>
+    <system:String x:Key="Lang_RecordIDColon">记录编号:</system:String>
+    <system:String x:Key="Lang_EnterRecordID">输入记录编号</system:String>
+    <system:String x:Key="Lang_ReturnBook">归还图书</system:String>
+    <system:String x:Key="Lang_SearchColon">搜索:</system:String>
+    <system:String x:Key="Lang_SearchByNameTitleID">按姓名、标题或编号搜索</system:String>
+    <system:String x:Key="Lang_TitleColon">标题:</system:String>
+    <system:String x:Key="Lang_AuthorColon">作者:</system:String>
+    <system:String x:Key="Lang_CategoryColon">分类:</system:String>
+    <system:String x:Key="Lang_ISBNColon">ISBN:</system:String>
+    <system:String x:Key="Lang_StatusColon">状态:</system:String>
+    <system:String x:Key="Lang_TotalCopiesColon">总副本数:</system:String>
+    <system:String x:Key="Lang_Save">保存</system:String>
+    <system:String x:Key="Lang_Cancel">取消</system:String>
+    <system:String x:Key="Lang_NameColon">姓名:</system:String>
+    <system:String x:Key="Lang_PhoneColon">电话:</system:String>
+    <system:String x:Key="Lang_EmailColon">邮箱:</system:String>
+    <system:String x:Key="Lang_MemberTypeColon">会员类型:</system:String>
+
+    <system:String x:Key="Lang_Login">登录</system:String>
+    <system:String x:Key="Lang_Username">用户名</system:String>
+    <system:String x:Key="Lang_Password">密码</system:String>
+    <system:String x:Key="Lang_EnterUsername">输入用户名</system:String>
+    <system:String x:Key="Lang_EnterPassword">输入密码</system:String>
+</ResourceDictionary>

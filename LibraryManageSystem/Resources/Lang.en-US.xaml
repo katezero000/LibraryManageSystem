@@ -1,0 +1,82 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                    xmlns:system="clr-namespace:System;assembly=mscorlib">
+    <system:String x:Key="Lang_Dashboard">Dashboard</system:String>
+    <system:String x:Key="Lang_BookManagement">Book Management</system:String>
+    <system:String x:Key="Lang_MemberManagement">Member Management</system:String>
+    <system:String x:Key="Lang_BorrowBooks">Borrow Books</system:String>
+    <system:String x:Key="Lang_ReturnBooks">Return Books</system:String>
+    <system:String x:Key="Lang_LibrarySystem">Library System</system:String>
+    <system:String x:Key="Lang_SwitchLanguage">Switch Language</system:String>
+
+    <system:String x:Key="Lang_SearchBooks">Search Books...</system:String>
+    <system:String x:Key="Lang_Search">Search</system:String>
+    <system:String x:Key="Lang_Clear">Clear</system:String>
+    <system:String x:Key="Lang_AddBook">Add Book</system:String>
+    <system:String x:Key="Lang_Import">Import</system:String>
+    <system:String x:Key="Lang_Export">Export</system:String>
+    <system:String x:Key="Lang_GenerateRandom">Generate Random</system:String>
+    <system:String x:Key="Lang_ID">ID</system:String>
+    <system:String x:Key="Lang_Title">Title</system:String>
+    <system:String x:Key="Lang_Author">Author</system:String>
+    <system:String x:Key="Lang_ISBN">ISBN</system:String>
+    <system:String x:Key="Lang_Status">Status</system:String>
+    <system:String x:Key="Lang_TotalCopies">Total Copies</system:String>
+    <system:String x:Key="Lang_AvailableCopies">Available Copies</system:String>
+    <system:String x:Key="Lang_Actions">Actions</system:String>
+    <system:String x:Key="Lang_Delete">Delete</system:String>
+
+    <system:String x:Key="Lang_SearchMembers">Search Members...</system:String>
+    <system:String x:Key="Lang_AddMember">Add Member</system:String>
+    <system:String x:Key="Lang_Name">Name</system:String>
+    <system:String x:Key="Lang_Phone">Phone</system:String>
+    <system:String x:Key="Lang_Email">Email</system:String>
+    <system:String x:Key="Lang_JoinDate">Join Date</system:String>
+
+    <system:String x:Key="Lang_SelectMember">Select Member</system:String>
+    <system:String x:Key="Lang_SelectBook">Select Book</system:String>
+    <system:String x:Key="Lang_Borrow">Borrow</system:String>
+    <system:String x:Key="Lang_BorrowRecords">Borrow Records</system:String>
+    <system:String x:Key="Lang_MemberName">Member Name</system:String>
+    <system:String x:Key="Lang_BookTitle">Book Title</system:String>
+    <system:String x:Key="Lang_BorrowDate">Borrow Date</system:String>
+    <system:String x:Key="Lang_DueDate">Due Date</system:String>
+
+    <system:String x:Key="Lang_SearchRecords">Search Records...</system:String>
+    <system:String x:Key="Lang_Return">Return</system:String>
+    <system:String x:Key="Lang_Lost">Lost</system:String>
+    <system:String x:Key="Lang_PendingReturns">Pending Returns</system:String>
+
+    <system:String x:Key="Lang_TotalBooks">Total Books</system:String>
+    <system:String x:Key="Lang_TotalMembers">Total Members</system:String>
+    <system:String x:Key="Lang_BooksBorrowed">Books Borrowed</system:String>
+    <system:String x:Key="Lang_BooksAvailable">Books Available</system:String>
+    <system:String x:Key="Lang_OverdueBooks">Overdue Books</system:String>
+
+    <system:String x:Key="Lang_MemberColon">Member:</system:String>
+    <system:String x:Key="Lang_BookColon">Book:</system:String>
+    <system:String x:Key="Lang_RecentBorrowRecords">Recent Borrow Records</system:String>
+    <system:String x:Key="Lang_RecordID">Record ID</system:String>
+    <system:String x:Key="Lang_Overdue">Overdue</system:String>
+    <system:String x:Key="Lang_RecordIDColon">Record ID:</system:String>
+    <system:String x:Key="Lang_EnterRecordID">Enter Record ID</system:String>
+    <system:String x:Key="Lang_ReturnBook">Return Book</system:String>
+    <system:String x:Key="Lang_SearchColon">Search:</system:String>
+    <system:String x:Key="Lang_SearchByNameTitleID">Search by Name, Title or ID</system:String>
+    <system:String x:Key="Lang_TitleColon">Title:</system:String>
+    <system:String x:Key="Lang_AuthorColon">Author:</system:String>
+    <system:String x:Key="Lang_ISBNColon">ISBN:</system:String>
+    <system:String x:Key="Lang_StatusColon">Status:</system:String>
+    <system:String x:Key="Lang_TotalCopiesColon">Total Copies:</system:String>
+    <system:String x:Key="Lang_Save">Save</system:String>
+    <system:String x:Key="Lang_Cancel">Cancel</system:String>
+    <system:String x:Key="Lang_NameColon">Name:</system:String>
+    <system:String x:Key="Lang_PhoneColon">Phone:</system:String>
+    <system:String x:Key="Lang_EmailColon">Email:</system:String>
+
+    <system:String x:Key="Lang_Login">Login</system:String>
+    <system:String x:Key="Lang_Username">Username</system:String>
+    <system:String x:Key="Lang_Password">Password</system:String>
+    <system:String x:Key="Lang_EnterUsername">Enter Username</system:String>
+    <system:String x:Key="Lang_EnterPassword">Enter Password</system:String>
+</ResourceDictionary>
